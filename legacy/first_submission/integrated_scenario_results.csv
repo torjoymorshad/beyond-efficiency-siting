@@ -1,0 +1,10 @@
+scenario,city,hypothetical_community_concern,pareto_optimal
+Equal concern,Cheonan,0.5,True
+Equal concern,Gimhae,0.5,False
+Equal concern,Daegu,0.5,True
+Higher concern in Cheonan,Cheonan,1.0,True
+Higher concern in Cheonan,Gimhae,0.5,True
+Higher concern in Cheonan,Daegu,0.0,True
+Higher concern in Daegu,Cheonan,0.0,True
+Higher concern in Daegu,Gimhae,0.5,False
+Higher concern in Daegu,Daegu,1.0,True

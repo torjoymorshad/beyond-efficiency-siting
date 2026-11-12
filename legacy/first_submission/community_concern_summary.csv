@@ -1,0 +1,15 @@
+﻿case_group,total_segments,actual_noise,predicted_noise
+Anyang-Hogye,4,2,2
+Geumcheon-Doksan,3,0,0
+Geumcheon-Policy,1,0,0
+Gimpo-Gurae,7,3,2
+Goyang-Deogi,2,1,0
+Incheon-Dohwa,1,0,0
+Muan-Oryong,2,0,0
+Multi-location policy,1,0,0
+Multiple siting conflicts,1,0,0
+National policy context,2,0,0
+Yeongdeungpo-Policy,2,0,0
+Yeongdeungpo-Projects,1,0,0
+Yongin-Jukjeon,1,0,0
+Yongin-Policy,2,0,0

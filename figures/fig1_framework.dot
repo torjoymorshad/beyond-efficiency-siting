@@ -1,0 +1,14 @@
+digraph F {
+  rankdir=TB; bgcolor="white"; dpi=300; nodesep=0.6; ranksep=0.55;
+  node [shape=box, style="rounded,filled", fontname="Arial", fontsize=12, margin="0.25,0.15", color="#24476B", penwidth=1.3];
+  edge [color="#476581", fontname="Arial", fontsize=10, penwidth=1.4, arrowsize=0.8];
+  C1 [label="C1  Environmental & infrastructure indicators\nGrid headroom | Free-cooling hours | Water supply margin\nFiscal self-reliance (justice criterion)\nOutput: region × indicator table with source-to-cell register", fillcolor="#E5F0FA"];
+  C2 [label="C2  Korean community-concern evidence\nCorpus (news, council minutes, petitions) → codebook v2\nDouble annotation + blind adjudication → classifiers\nOutput: coded documents with dispute, region and speaker", fillcolor="#E3F3EB"];
+  {rank=same; C1; C2}
+  C3 [label="C3  Evidence alignment & multi-objective analysis\nEvent-cluster de-duplication → region concern score (Beta posterior)\nPareto dominance in raw units | non-dominated ranks\nFrontier membership under uncertainty | leave-one-objective-out", fillcolor="#FDF0DA"];
+  C4 [label="C4  Explanation & participatory review\nCriterion-level dominance explanations\nTechnical-only vs integrated frontier comparison\nStakeholder review of criteria (future work)", fillcolor="#F0EDF9"];
+  C1 -> C3 [label=" indicators + uncertainty"];
+  C2 -> C3 [label=" coded evidence"];
+  C3 -> C4 [label=" frontier, ranks, explanations"];
+  C4:e -> C3:e [style=dashed, color="#B04A4A", xlabel="stakeholder\nrevision of criteria  ", fontcolor="#B04A4A", constraint=false];
+}

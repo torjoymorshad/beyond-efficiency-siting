@@ -1,0 +1,22 @@
+{
+  "P30_ACC": "28/30",
+  "P30_ACC_CI": "0.79–0.98",
+  "P30_BASELINE": "0.80",
+  "P30_GROUPS": "14",
+  "P30_MCNEMAR_PMIN": "0.25",
+  "P30_N": "30",
+  "P30_POS": "6",
+  "P30_POS_GROUPS": "3",
+  "P30_REC": "4/6",
+  "P30_REC_CI": "0.30–0.90",
+  "R0_ALPHA_NOISE": "0.02 [-0.48, 0.48]",
+  "R0_ALPHA_OPPOSITION": "0.62 [0.15, 1.00]",
+  "R0_ALPHA_PERMITTING": "0.72 [0.25, 1.00]",
+  "R0_ALPHA_SAFETY": "0.26 [-0.24, 0.64]",
+  "R0_DISAGREE_B_ONLY": "28",
+  "R0_DISAGREE_TOTAL": "28",
+  "R0_N_CATEGORIES": "15",
+  "R0_N_REPORTED": "4",
+  "R0_N_SUBSET": "15",
+  "R0_N_WITHHELD": "11"
+}

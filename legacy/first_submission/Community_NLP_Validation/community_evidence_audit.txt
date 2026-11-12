@@ -1,0 +1,43 @@
+KOREAN COMMUNITY EVIDENCE AUDIT
+=============================================
+Total records: 3
+Source text checked: 3
+Independent reviews completed: 0
+
+Source: GI-01
+Location: Gimhae
+Project: NHN Data Center
+Original category: OPPOSITION
+Reviewed category: OPPOSITION
+Source checked: Yes
+Review status: Pending
+Notes: Checked against OhmyNews, 2020-07-14. Opposition attributed to an environmental organization, not a representative resident survey. Independent label review still required.
+URL: https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0002658076
+---------------------------------------------
+Source: DG-01
+Location: Daegu
+Project: National Data Center
+Original category: CONSTRUCTION
+Reviewed category: CONSTRUCTION;TRANSPORT
+Source checked: Yes
+Review status: Pending
+Notes: Verified against Maeil Newspaper, 2023-10-18. Residents raised concerns about transportation, parking, road access, and possible construction-related property damage. This concerns an existing government data center, not a proposed AI data center. Independent annotation review remains pending.
+URL: https://www.imaeil.com/page/view/2023101814562497862
+---------------------------------------------
+Source: CH-02
+Location: Cheonan/Chungnam
+Project: Regional data center concerns
+Original category: ENERGY;WATER
+Reviewed category: ENERGY;WATER;EMPLOYMENT
+Source checked: Yes
+Review status: Pending
+Notes: Checked against Yonhap News, 2026-09-28. The statement was attributed to the Chungnam Environmental Movement Federation. It concerns regional electricity demand, water use, and limited local employment benefits. Cheonan was one of several cities mentioned. This is not evidence of representative Cheonan resident opinion. Independent annotation review remains pending.
+URL: https://www.yna.co.kr/view/AKR20260928083100063
+---------------------------------------------
+
+LIMITATIONS
+1. Three records are insufficient for meaningful NLP validation.
+2. Independent annotation review remains pending.
+3. Sources represent different projects and stakeholder groups.
+4. No city-level public acceptance scores were established.
+5. Source checks do not establish the truth of reported concerns.

@@ -1,0 +1,16 @@
+category,A_pos,B_pos,reported_kappa,max_kappa_given_marginals,subset_structure,disagreements,disagreements_B_only,alpha,alpha_ci_lo,alpha_ci_hi,reported
+CONSTRUCTION,1,1,1.0,1.0,True,0,0,,,,withheld (<=2 positives)
+EMPLOYMENT,1,2,0.636,0.636,True,1,1,,,,withheld (<=2 positives)
+ENERGY,1,5,0.256,0.256,True,4,4,,,,withheld (<=2 positives)
+GOVERNANCE,2,2,1.0,1.0,True,0,0,,,,withheld (<=2 positives)
+LOCATION,2,4,0.6,0.6,True,2,2,,,,withheld (<=2 positives)
+NOISE,3,11,0.19,0.19,True,8,8,0.016,-0.476,0.483,reported
+OPPOSITION,8,11,0.625,0.625,True,3,3,0.623,0.149,1.0,reported
+PARTICIPATION,1,2,0.636,0.636,True,1,1,,,,withheld (<=2 positives)
+PERMITTING,4,6,0.714,0.714,True,2,2,0.718,0.251,1.0,reported
+POLICY,2,2,1.0,1.0,True,0,0,,,,withheld (<=2 positives)
+PROJECT_ANNOUNCEMENT,1,1,1.0,1.0,True,0,0,,,,withheld (<=2 positives)
+PROJECT_CANCELLATION,1,1,1.0,1.0,True,0,0,,,,withheld (<=2 positives)
+SAFETY,6,12,0.333,0.333,True,6,6,0.262,-0.24,0.636,reported
+TRANSPORT,1,1,1.0,1.0,True,0,0,,,,withheld (<=2 positives)
+WATER,1,2,0.636,0.636,True,1,1,,,,withheld (<=2 positives)

@@ -1,0 +1,31 @@
+﻿article_id,segment_id,case_group,noise_label,predicted_noise_label,correct
+DC-001,DC-001-S01,Anyang-Hogye,0,0,True
+DC-001,DC-001-S02,Anyang-Hogye,1,1,True
+DC-002,DC-002-S01,Anyang-Hogye,0,0,True
+DC-002,DC-002-S02,Anyang-Hogye,1,1,True
+DC-003,DC-003-S01,Gimpo-Gurae,0,0,True
+DC-003,DC-003-S02,Gimpo-Gurae,1,1,True
+DC-004,DC-004-S01,Gimpo-Gurae,0,0,True
+DC-004,DC-004-S02,Gimpo-Gurae,1,1,True
+DC-005,DC-005-S01,Gimpo-Gurae,0,0,True
+DC-005,DC-005-S02,Gimpo-Gurae,1,0,False
+DC-006,DC-006-S01,Gimpo-Gurae,0,0,True
+DC-007,DC-007-S01,Incheon-Dohwa,0,0,True
+DC-008,DC-008-S01,Muan-Oryong,0,0,True
+DC-009,DC-009-S01,Goyang-Deogi,0,0,True
+DC-010,DC-010-S01,Goyang-Deogi,1,0,False
+DC-011,DC-011-S01,Yongin-Jukjeon,0,0,True
+DC-012,DC-012-S01,Yongin-Policy,0,0,True
+DC-013,DC-013-S01,Yongin-Policy,0,0,True
+DC-014,DC-014-S01,Geumcheon-Doksan,0,0,True
+DC-015,DC-015-S01,Geumcheon-Doksan,0,0,True
+DC-016,DC-016-S01,Muan-Oryong,0,0,True
+DC-017,DC-017-S01,National policy context,0,0,True
+DC-018,DC-018-S01,Geumcheon-Doksan,0,0,True
+DC-019,DC-019-S01,Multi-location policy,0,0,True
+DC-020,DC-020-S01,National policy context,0,0,True
+DC-021,DC-021-S01,Yeongdeungpo-Policy,0,0,True
+DC-022,DC-022-S01,Multiple siting conflicts,0,0,True
+DC-023,DC-023-S01,Geumcheon-Policy,0,0,True
+DC-024,DC-024-S01,Yeongdeungpo-Projects,0,0,True
+DC-025,DC-025-S01,Yeongdeungpo-Policy,0,0,True

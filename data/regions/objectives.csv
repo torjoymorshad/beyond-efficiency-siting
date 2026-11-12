@@ -1,0 +1,6 @@
+objective,column,direction,unit,uncertainty,uncertainty_type,set,justification
+Grid headroom,grid_headroom_mw,max,MW,0.15,relative,technical,"Connection capacity is the binding constraint for AI data centers (IEA 2025; Lee & Jeong 2026 rank grid capacity and timely connection first); municipal electricity sales measure demand, not headroom"
+Free-cooling hours,free_cooling_hours,max,h/yr,0.05,relative,technical,"Hours with outdoor dry-bulb <= threshold determine economiser cooling potential; annual mean temperature is a weak proxy because it hides diurnal and seasonal distribution"
+Water supply margin,water_margin_pct,max,%,3,absolute,technical,"(facility capacity - peak daily supply)/capacity measures spare water that cooling could draw on; leakage rate measures pipe efficiency, not availability"
+Community concern intensity,community_concern,min,share of event clusters,from_column,absolute,community,"Posterior share of a region's data-center event clusters that carry at least one coded concern (Section 3.4); uncertainty column community_concern_sd"
+Fiscal self-reliance,fiscal_self_reliance_pct,max,%,1,absolute,justice,"Distributive-justice criterion: siting burdens in municipalities with low fiscal capacity concentrates externalities where the capacity to negotiate benefits and mitigate impacts is weakest (Schlosberg 2007; Jenkins et al. 2016)"

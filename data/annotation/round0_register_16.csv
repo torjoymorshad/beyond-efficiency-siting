@@ -1,0 +1,17 @@
+﻿record_id,source_id,city,source_date,speaker_type,original_korean_text,concern_labels,source_url,verification_status,case_group
+GI-001,GI-01,Gimhae,2020-07-14,Journalist,"환경단체, '시민 불안 야기' 김해 NHN 데이터센터 반대",OPPOSITION,https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0002658076,Source_Checked_Label_Pending,Gimhae_NHN
+DG-001,DG-01,Daegu,2023-10-18,Journalist,대구 데이터센터 주민 간담회 열려…교통 편의·주택 균열 보상 등 민원 제기,CONSTRUCTION;TRANSPORT,https://www.imaeil.com/page/view/2023101814562497862,Source_Checked_Label_Pending,Daegu_Government
+CH-001,CH-02,Cheonan/Chungnam,2026-09-28,Journalist,"충남환경단체 ""AI데이터센터 무분별 유치 중단해야""",OPPOSITION,https://www.yna.co.kr/view/AKR20260928083100063,Source_Checked_Label_Pending,Chungnam_Regional
+CH-002,CH-01,Cheonan,2026-01-29,Journalist,충남 천안에 80㎿급 AI 데이터센터 건립…투자협약 체결,PROJECT_ANNOUNCEMENT,https://www.yna.co.kr/view/AKR20260129083000063,Source_Checked_Label_Pending,Cheonan_Jiksan
+GI-002,GI-03,Gimhae,2024-08-07,Journalist,무산된 김해 데이터센터 부지에 결국 대단지 아파트만 건립,PROJECT_CANCELLATION,https://www.yna.co.kr/view/AKR20240807060500052,Source_Checked_Label_Pending,Gimhae_NHN
+GC-001,GC-01,Seoul/Geumcheon,2026-09-07,Journalist,"금천구 ""데이터센터 건축 허가 시 주민의견 고려""",PARTICIPATION,https://www.yna.co.kr/view/AKR20260907127000004,Source_Checked_Label_Pending,Geumcheon_Doksan
+GY-001,GY-01,Goyang,2024-09-10,Journalist,고양시 덕이동 데이터센터 착공 신고 반려에 업체 행정심판 청구,PERMITTING,https://www.yna.co.kr/view/AKR20240909117300060,Source_Checked_Label_Pending,Goyang_Deogi
+GP-001,GP-01,Gimpo,2024-11-17,Journalist,"주민 반발에 중단된 김포 데이터센터, 행정심판 거쳐 재추진",OPPOSITION;PERMITTING,https://www.yna.co.kr/view/AKR20241115094000065,Source_Checked_Label_Pending,Gimpo_Gurae
+MU-001,MU-01,Muan,2026-09-03,Journalist,"무안군의회 ""주택과 200m…오룡지구 데이터센터 건립 반대""",OPPOSITION;LOCATION,https://www.yna.co.kr/view/AKR20260903136100054,Source_Checked_Label_Pending,Muan_Oryong
+GP-002,GP-02,Gimpo,2024-07-26,Journalist,"김포시, '전자파 피해 우려' 데이터센터 착공 신고 반려",SAFETY;PERMITTING,https://www.yna.co.kr/view/AKR20240726154100065,Source_Checked_Label_Pending,Gimpo_Gurae
+GP-003,GP-03,Gimpo,2024-06-27,Journalist,"김포 주민들 데이터센터 건립 반대집회…""전자파 피해 우려""",OPPOSITION;SAFETY,https://www.yna.co.kr/view/AKR20240627114600065,Source_Checked_Label_Pending,Gimpo_Gurae
+IC-001,IC-01,Incheon,2026-05-09,Journalist,"인천 도화동 주민들 ""건강권 위협…데이터센터 건립 백지화해야""",OPPOSITION;SAFETY,https://www.yna.co.kr/view/AKR20260508142800065,Source_Checked_Label_Pending,Incheon_Dohwa
+YO-001,YO-01,Yongin,2022-07-13,Journalist,"용인시, '주민 반발' 죽전 데이터센터 건립 사업 감사 착수",OPPOSITION;PERMITTING,https://www.yna.co.kr/view/AKR20220713105600061,Source_Checked_Label_Pending,Yongin_Jukjeon
+GP-004,GP-04,Gimpo,2024-10-21,Journalist,"경기도 행정심판위 ""김포시 데이터센터 착공신고 반려는 부당""",PERMITTING,https://www.yna.co.kr/view/AKR20241021142000065,Source_Checked_Label_Pending,Gimpo_Gurae
+GY-002,GY-02,Goyang,2025-05-26,Journalist,고양 식사동 데이터센터 건립 심의?…주민들 충돌 우려,OPPOSITION;LOCATION,https://www.newsis.com/view/NISX20250526_0003190208,Source_Checked_Label_Pending,Goyang_Siksa
+YO-002,YO-02,Yongin,2024-08-23,Journalist,"'데이터센터 난립 방지'…용인시, 건축위원회 심의 대상에 포함",POLICY;SAFETY,https://www.yna.co.kr/view/AKR20240823091800061,Source_Checked_Label_Pending,Yongin_Policy

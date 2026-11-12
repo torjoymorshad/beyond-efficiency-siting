@@ -1,0 +1,11 @@
+region_id,region_name,spatial_unit,grid_headroom_mw,grid_source,grid_year,free_cooling_hours,kma_station_id,kma_years,water_margin_pct,water_source,water_year,fiscal_self_reliance_pct,fiscal_source,fiscal_year,population_density,density_source,density_year,inclusion_reason
+CHEONAN,Cheonan,시·군·구,,,,,,,,,,,,,,,,"Lee et al. (2025) candidate; 2026 80 MW AI data-center agreement"
+GIMHAE,Gimhae,시·군·구,,,,,,,,,,,,,,,,"Lee et al. (2025) candidate; 2020 NHN project withdrawn"
+DAEGU,Daegu,특별·광역시,,,,,,,,,,,,,,,,"Lee et al. (2025) candidate; 2023 resident meeting on national data center"
+GIMPO,Gimpo,시·군·구,,,,,,,,,,,,,,,,"Documented dispute (Gurae-dong, 2024)"
+GOYANG,Goyang,시·군·구,,,,,,,,,,,,,,,,"Documented disputes (Deogi-dong 2024; Siksa-dong 2025)"
+YONGIN,Yongin,시·군·구,,,,,,,,,,,,,,,,"Documented dispute (Jukjeon 2022) and siting rule (2024)"
+INCHEON,Incheon,특별·광역시,,,,,,,,,,,,,,,,"Documented dispute (Dohwa-dong 2026)"
+GEUMCHEON,Seoul Geumcheon-gu,자치구,,,,,,,,,,,,,,,,"Documented dispute (Doksan-dong) and consultation rule (2026)"
+MUAN,Muan,군,,,,,,,,,,,,,,,,"Documented dispute (Oryong district 2026); non-metropolitan"
+CHUNCHEON,Chuncheon,시·군·구,,,,,,,,,,,,,,,,"Contrast case: operating hyperscale facility, no comparable dispute coverage"
