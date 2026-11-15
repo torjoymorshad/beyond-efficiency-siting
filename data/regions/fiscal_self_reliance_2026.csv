@@ -1,0 +1,11 @@
+region_id,region_name,fiscal_self_reliance_pct,fiscal_year,source,source_url
+CHEONAN,Cheonan,33.28,2026,Local Finance 365 (지방재정365),
+GIMHAE,Gimhae,25.16,2026,Local Finance 365 (지방재정365),
+DAEGU,Daegu,35.19,2026,Local Finance 365 (지방재정365),
+GIMPO,Gimpo,34.53,2026,Local Finance 365 (지방재정365),
+GOYANG,Goyang,32.44,2026,Local Finance 365 (지방재정365),
+YONGIN,Yongin,46.73,2026,Local Finance 365 (지방재정365),
+INCHEON,Incheon,44.15,2026,Local Finance 365 (지방재정365),
+GEUMCHEON,Seoul Geumcheon-gu,21.64,2026,Local Finance 365 (지방재정365),
+MUAN,Muan,15.00,2026,Local Finance 365 (지방재정365),
+CHUNCHEON,Chuncheon,18.72,2026,Local Finance 365 (지방재정365),

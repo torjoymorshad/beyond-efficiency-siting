@@ -1,13 +1,11 @@
-Data and code availability statement (for the manuscript)
+Data and code availability statement (as used in the manuscript)
 
-The code, codebook (v2), annotation protocol, de-identified annotation sheets
-for the calibration and main rounds, blind-adjudication decisions, regional
-indicator table with its source-to-cell register, and all scripts that
-produce the figures and tables of this article are openly available at
-[GITHUB_URL] (archived release [DOI_IF_ANY]). The repository also contains the
-30 analyst-written pilot segments and the scripts and data behind the first
-submission for traceability. Korean news texts are not redistributed for
-copyright reasons; the repository provides each document's metadata, URL,
-the 200-character lede supplied by BigKinds, and the coded evidence spans,
-which suffice to retrieve and re-code the documents. Official indicator data
-are publicly available from the sources listed in Table 2.
+Code, codebook v2, the annotation protocol, the first-round agreement
+marginals, the stored pilot predictions, the three-city proxy data, the
+ten-region fiscal register and the indicator templates are openly available at
+https://github.com/torjoymorshad/beyond-efficiency-siting (archived release
+DOI: to be added). The 16-record register is released with record identifiers,
+URLs, regions, dates and short excerpts; publisher-owned full articles are not
+redistributed, and the first-round coders are identified only as coder A and
+coder B. Scripts for the planned full study are included but have not yet been
+run on real data.

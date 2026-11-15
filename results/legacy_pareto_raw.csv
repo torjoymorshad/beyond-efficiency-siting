@@ -1,0 +1,4 @@
+city,density_2023,mean_temp_2025,leakage_pct_2024,nondominated_2obj,nondominated_3obj
+Cheonan,1031.13,13.0,16.6,True,True
+Gimhae,1151.25,15.3,19.9,False,False
+Daegu,1583.86,15.1,3.9,False,True

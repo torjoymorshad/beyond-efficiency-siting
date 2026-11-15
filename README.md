@@ -1,78 +1,97 @@
-# Beyond Efficiency — reproducibility package
+# Beyond Efficiency — code and data
 
 Code, data and annotation materials for *Beyond Efficiency: A Socio-Technical
-Machine Learning Framework for Reconciling AI Data Center Expansion with
-Environmental and Community Concerns in South Korea* (revised submission).
+Framework and Exploratory Evidence for Community-Aware AI Data Center Siting in
+South Korea*.
 
-Every number in the revised manuscript that comes from an analysis is written
-by a script below into `results/manuscript_values.json`, under the same key as
-the «KEY» placeholder in the manuscript. `tools/fill_manuscript.py` writes the
-values into the .docx and lists any that are still missing.
+The paper proposes a four-component framework (regional indicators, Korean
+community-concern evidence, multi-objective comparison, participatory
+explanation) and reports three **exploratory** analyses. The repository has two
+parts, kept separate so that nothing here implies an experiment was run when it
+was not:
 
-## Run order
+1. **Reproducible now:** the three exploratory analyses reported in the paper.
+2. **Proposed pipeline:** scripts, codebook and templates for the full study.
+   They are written and documented but have **not** been run on real data, and
+   the paper reports no results from them.
 
-| Step | Command | Needs (you provide) | Produces |
+## 1. Analyses reported in the paper
+
+```bash
+pip install -r requirements.txt
+python scripts/00_round0_agreement.py     # Table 4, Fig. 2
+python scripts/01_pilot30_reanalysis.py   # Table 5 (Wilson CIs, baseline, McNemar bound)
+python scripts/02_legacy_pareto_raw.py    # Table 2, Fig. 4
+```
+
+| Script | Input | Output | Paper |
 |---|---|---|---|
-| 0 | `python scripts/00_round0_agreement.py` | — (included) | α + CIs for the 16-record round-0 register; Fig. S1 |
-| 1 | `python scripts/01_pilot30_reanalysis.py` | — (included) | Wilson CIs, McNemar bound for the 30-segment pilot |
-| 2 | `python scripts/10_build_corpus.py` | BigKinds .xlsx exports / CSVs in `data/corpus/raw/` | `data/corpus/corpus.csv` |
-| 3 | `python scripts/11_make_annotation_sheets.py --round calibration --n 30` | corpus | blind coder workbooks |
-| 4 | `python scripts/12_agreement.py --round calibration` | coded calibration workbooks | calibration α; revise codebook |
-| 5 | `python scripts/11_make_annotation_sheets.py --round main` then `12_agreement.py --round main` | coded main workbooks | Table 4, Fig. 4 |
-| 6 | `python scripts/13_adjudication.py build` / `merge` | adjudicator decisions | `data/corpus/gold.csv` |
-| 7 | `python scripts/20_train_eval.py [--klue] [--llm results/llm_zeroshot.csv]` | gold corpus (+GPU for `--klue`) | Table 5 |
-| 7b | `python scripts/22_llm_zeroshot.py` (optional) | `ANTHROPIC_API_KEY` | zero-shot baseline |
-| 8 | `python scripts/21_transfer_test.py` | `data/pilot30/pilot30_texts.csv` (the 30 segments) | transfer test, cue-word shares |
-| 9 | `python scripts/30_free_cooling_hours.py` | KMA ASOS hourly CSVs in `data/regions/kma/` | free-cooling hours |
-| 10 | fill `data/regions/indicators.csv` from the template | official values + source/year per cell | Table 2 |
-| 11 | `python scripts/31_pareto_siting.py --set technical` | indicators | Fig. 2, Fig. 3 |
-| 12 | `python scripts/32_aggregate_concerns.py` | gold corpus | region concern scores |
-| 13 | `python scripts/31_pareto_siting.py --set integrated` then `33_compare_frontiers.py` | — | Table 6, Fig. 5 |
-| 14 | `python tools/fill_manuscript.py in.docx out.docx` | — | filled manuscript |
+| `00_round0_agreement.py` | `data/annotation/round0_table6_marginals.csv` (per-category positives and κ from the first round) | `results/round0_agreement.csv`, `results/fig_round0_alpha.png` | Sec. 4.1, Table 4, Fig. 2 |
+| `01_pilot30_reanalysis.py` | `data/pilot30/pilot30_char_predictions.csv` (stored labels and predictions; the 30 sentence texts were not retained) | values in `results/manuscript_values.json` | Sec. 4.2, Table 5, Fig. 3 |
+| `02_legacy_pareto_raw.py` | `legacy/first_submission/environmental_data.csv` | `results/legacy_pareto_raw.csv`, `results/fig_legacy_pareto_raw.png` | Sec. 4.3, Table 2, Fig. 4 |
 
-`pip install -r requirements.txt`. Steps 0–1 and 9–14 run on a laptop. The
-`--klue` option fine-tunes `klue/roberta-base` once per category and fold
-(4 epochs, lr 2e-5, max length 256); use a CUDA GPU. This option was written
-against the Hugging Face Transformers API but could not be executed in the
-environment where the package was assembled, so run it once on a small subset
-before the full run.
+`data/annotation/round0_register_16.csv` lists the 16 first-round records
+(identifier, region, date, short Korean excerpt, URL). The two first-round coders
+are identified only as coder A and coder B.
 
-## Data sources to collect (step 10)
+`data/regions/fiscal_self_reliance_2026.csv` holds the 2026 fiscal self-reliance
+of the ten candidate regions (paper Appendix B). It is the only framework
+indicator compiled so far.
 
-| Column | Official source | Notes |
+**Reconstruction note.** For every first-round category, the reported Cohen's κ
+equals the maximum attainable given the two coders' marginals. That happens only
+when one coder's positives are a subset of the other's, so each 2×2 table is
+fully determined by the marginals; `00_round0_agreement.py` checks this and
+rebuilds the tables before computing Krippendorff's α (10,000 unit-bootstrap
+replicates, seed 2026).
+
+**Known discrepancy.** `legacy/first_submission/environmental_data.csv` differs
+from Table 1 of the first submission in two values (Daegu density 1,583.86 vs
+1,606.07; Cheonan mean temperature 13.0 vs 13.1 °C). Neither changes either
+frontier. The paper uses the file values and notes the difference.
+
+## 2. Proposed pipeline for the full study (not yet run)
+
+| Step | Script | Needs |
 |---|---|---|
-| grid_headroom_mw | KEPCO published substation / feeder connection-capacity data (한전ON) | sum of available capacity of substations serving the unit; record substation list |
-| free_cooling_hours | KMA ASOS hourly temperature (data.kma.go.kr) | nearest ASOS station; ≥ 5 recent complete years |
-| water_margin_pct | Ministry of Environment Waterworks Statistics (상수도통계) | (facility capacity − peak daily supply) / capacity |
-| fiscal_self_reliance_pct | Ministry of the Interior and Safety, Local Finance 365 (지방재정365) | 재정자립도, same year for all units |
-| population_density | KOSIS resident registration / cadastral area | context only, not an objective |
+| Corpus | `10_build_corpus.py` | BigKinds exports, council minutes, petitions in `data/corpus/raw/` |
+| Annotation sheets | `11_make_annotation_sheets.py --round calibration\|main` | corpus |
+| Agreement | `12_agreement.py --round calibration\|main` | two coders' completed workbooks |
+| Adjudication | `13_adjudication.py build\|merge` | decisions of a non-author, non-coder adjudicator |
+| Classifiers | `20_train_eval.py [--klue]` | gold corpus; CUDA GPU for `--klue` (untested) |
+| Transfer test | `21_transfer_test.py` | the 30 pilot sentences (not available) |
+| LLM baseline (optional) | `22_llm_zeroshot.py` | API key; disclosed baseline only, never gold labels |
+| Free-cooling hours | `30_free_cooling_hours.py` | KMA ASOS hourly CSVs |
+| Pareto | `31_pareto_siting.py --set technical\|integrated` | filled `data/regions/indicators.csv` |
+| Concern scores | `32_aggregate_concerns.py` | gold corpus |
+| Frontier comparison | `33_compare_frontiers.py` | both frontiers |
 
-Fill `*_source` and `*_year` for every cell: this is the source-to-cell
-register the reviewers asked for. Use one spatial unit per region and state it.
+Codebook v2 and the annotation protocol are in `codebook/`. Indicator
+definitions and directions are in `data/regions/objectives.csv`; fill
+`data/regions/indicators_TEMPLATE.csv` with a source and year for every cell.
 
-## Corpus collection (step 2)
+| Indicator | Official source |
+|---|---|
+| Grid headroom (MW) | KEPCO connection-capacity data (한전ON) |
+| Free-cooling hours (h/yr) | KMA ASOS hourly temperature |
+| Water supply margin (%) | Waterworks statistics (상수도통계) |
+| Fiscal self-reliance (%) | Local Finance 365 (지방재정365) |
 
-BigKinds (bigkinds.or.kr) news search, 2018-01-01 to the collection date, query
-`데이터센터 AND (주민 OR 반대 OR 우려 OR 민원 OR 소음 OR 전자파 OR 허가)` plus each
-region name; export to Excel. Add council minutes (지방의회 회의록 검색) and
-petitions/civil complaints as CSV (`doc_id,date,source,doc_type,title,text,url`).
-Target: 200–400 documents after de-duplication.
+`tools/fill_manuscript.py` belongs to the proposed pipeline and is not used by
+the current paper.
 
-**Copyright.** News text is not redistributed. The public release contains
-metadata, URLs, the 200-character BigKinds lede, labels and evidence spans.
+## Copyright and privacy
 
-## Known issue carried over from the first submission
-
-`legacy/first_submission/environmental_data.csv` differs from Table 1 of the
-first submission (e.g., Daegu density 1,583.86 vs 1,606.07; Cheonan mean
-temperature 13.0 vs 13.1 °C). The revised analysis does not use these values;
-the legacy files are kept only so the first-submission results stay traceable.
+Korean news texts are not redistributed; records carry URLs and short excerpts
+only. Personal names of private individuals must be removed from petitions and
+complaints before annotation or release.
 
 ## Layout
 
-`lib/` shared code · `scripts/` analysis steps · `codebook/` codebook v2 and
-annotation protocol · `data/` inputs and templates · `results/` generated ·
-`legacy/first_submission/` scripts and data behind the first submission.
+`lib/` shared code · `scripts/` analyses · `codebook/` codebook v2 and protocol ·
+`data/` inputs and templates · `results/` generated outputs ·
+`legacy/first_submission/` scripts and data behind the first submission, kept
+for traceability.
 
 ## Licence
 
