@@ -1,4 +1,4 @@
-# Beyond Efficiency — code and data
+# Beyond Efficiency: A Socio-Technical Framework and Exploratory Evidence for Community-Aware AI Data Center Siting in South Korea. — code and data
 
 Code, data and annotation materials for *Beyond Efficiency: A Socio-Technical
 Framework and Exploratory Evidence for Community-Aware AI Data Center Siting in
