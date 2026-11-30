@@ -1,0 +1,25 @@
+﻿record_id,title,date,region,source,url,document_type,project_id,event_id,korean_excerpt,verification_status,eligibility_status,notes
+R001,천안·아산 데이터센터 득 보다 실 반대 여론 고개,2026-11-04,Cheonan,대전일보,https://www.daejonilbo.com/news/articleView.html?idxno=2311418,news_article,,,,pending,pending,Check whether the reported event is specifically attributable to Cheonan.
+R002,물·전기 부담 지역에 떠안기는 AI데이터센터... 졸속 추진 중단해야,2026-10-26,Cheonan,오마이뉴스,https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0003278790,news_article,,,,pending,pending,Regional Chungnam coverage; check geographic attribution and potential overlap with R001.
+R003,"데이터센터 무산 김해 부원 스마트 지구, 공동주택 건립 본격화",2026-03-24,Gimhae,연합뉴스,https://www.yna.co.kr/view/AKR20260324151600052,news_article,,,,pending,pending,Potential same event as R004; verify.
+R004,김해 데이터센터 무산된 땅에 아파트 본궤도,2026-03-25,Gimhae,부산일보,https://www.busan.com/view/busan/view.php?code=2026032518061216999,news_article,,,,pending,pending,Potential same event as R003; verify.
+R005,"추경호시장, SK의 대구 AI 데이터센터 건립 계획 중단 대안 제시 요구",2026-07-29,Daegu,대구신문,https://www.dgenews.com/news/articleView.html?idxno=40228,news_article,,,,pending,pending,Potential same project as R006; verify whether distinct events.
+R006,SK 데이터센터마저 무산된 대구…1년 새 9개사 4098억 투자 철회,2026-11-11,Daegu,시사포커스,https://www.sisafocus.co.kr/news/articleView.html?idxno=367477,news_article,,,,pending,pending,Potential same project as R005; verify whether distinct events.
+R007,김포 주민들 데이터센터 건립 반대집회…전자파 피해 우려,2024-06-27,Gimpo,연합뉴스,https://www.yna.co.kr/view/AKR20240627114600065,news_article,,,,pending,pending,
+R008,김포 구래동에 또 데이터센터… 주민 반대 '불보듯',2025-08-27,Gimpo,경인일보,https://www.kyeongin.com/article/1750256,news_article,,,,pending,pending,Check project identity against R007.
+R009,"주민 의견 배제된 설명회, 사리현동 데이터센터 갈등 심화",2025-07-09,Goyang,고양신문,https://www.mygoyang.com/news/articleView.html?idxno=84838,news_article,,,,pending,pending,
+R010,"문봉데이터센터 설명회, 주민 반발로 '파행'",2025-04-25,Goyang,고양신문,https://www.mygoyang.com/news/articleView.html?idxno=83893,news_article,,,,pending,pending,
+R011,주택가 인근에 데이터센터 건립?…주민들 “취소하라” / KBS 2024.02,2024-02-03,Goyang,KBS 뉴스,https://www.youtube.com/watch?v=vkJYCuMfZo8,broadcast_video,,,,pending,pending,Verify location and obtain permitted official transcript.
+R012,GS건설 용인 데이터센터 무산 위기…주민 반발에 전력 공급까지 끊겼다,2026-11-14,Yongin,ABC뉴스,https://www.abcn.kr/news/articleView.html?idxno=94520,news_article,,,,pending,pending,Potential same event as R013; verify.
+R013,"GS건설, 용인 데이터센터 무산 우려…주민 반발에 인허가 또 '불허'",2026-11-16,Yongin,내외경제TV,https://www.nbntv.co.kr/news/articleView.html?idxno=4027536,news_article,,,,pending,pending,Potential same event as R012; verify.
+R014,"현대엔지니어링, 8천700억원 규모 인천 데이터센터 공사 수주",2026-10-07,Incheon,연합뉴스,https://www.yna.co.kr/view/AKR20261007040600003,news_article,,,,pending,pending,Check original administrative district and project identity against R015.
+R015,"북항 데이터센터, 사업자와 이견 못 좁혀 … 상인과 주민 등 집단행동",2026-11-19,Incheon,인천뉴스,https://www.incheonnews.com/news/articleView.html?idxno=443352,news_article,,,,pending,pending,Check project identity against R014.
+R016,[단독] 인천 관통 부천 데이터센터 특고압 반대 '격화'··· 2차 설명회 앞둬,2026-11-16,Incheon,인천투데이,https://www.incheontoday.com/news/articleView.html?idxno=326428,news_article,,,,pending,pending,Cross-boundary project: verify affected region and facility location separately.
+R017,"“전자파·소음 기준 이내인데”…독산동 데이터센터, 주민 반발에 사업 표류",,Geumcheon-gu,한국전파진흥협회 전자파 안전정보 포털 (as supplied),https://emf.kca.kr/web/Board/9522/detailView.do?menu=,reposted_article,,,,pending,pending,Publication date missing; verify portal identity and locate original publisher.
+R018,"용인시 데이터센터 불허 사례, 독산동도 막을 수 있을까",2026-11-19,Geumcheon-gu,금천in,https://slv.gcinnews.com/news/articleView.html?idxno=15256,news_article,,,,pending,pending,Verify location-specific evidence and original text.
+R019,"무안 오룡지구 주민들, 데이터센터 건립 강력 반대",2026-11-18,Muan,연합뉴스,https://www.yna.co.kr/view/AKR20261118121100054,news_article,,,,pending,pending,Potential same event as R020; verify.
+R020,"통합특별시 무안 오룡·남악 주민들, “200MW급 데이터센터 건립 강력 [반대]”",2026-11-18,Muan,무안신문,https://www.mdns.co.kr/news/articleView.html?idxno=41876,news_article,,,,pending,pending,Potential same event as R019; verify.
+R021,"전남광주시, 무안에 3700억 규모 첨단 농산업 거점 구축",2026-11-23,Muan,명성뉴스,http://www.msonews.co.kr/news/articleView.html?idxno=25018,news_article,,,,pending,pending,Agricultural data infrastructure; verify eligibility for AI data center study.
+R022,강원특별자치도투자지원센터 > 투자대상지 > 수열에너지,,Chuncheon,강원특별자치도 공식 웹사이트,https://gangwoninvest.gwd.go.kr/gwcia/place/h_energy,government_webpage,,,,pending,pending,Publication date missing; record access date when verified.
+R023,춘천시 데이터센터 6개·기업 359개 유치…데이터산업 수도 목표,2023-10-24,Chuncheon,연합뉴스,https://www.yna.co.kr/view/AKR20231024122800062,news_article,,,,pending,pending,
+R024,AI데이터센터 성공적 추진 위해…강원도·한전 맞손,2026-09-09,Chuncheon,한겨레,https://www.hani.co.kr/arti/area/gangwon/1277013.html,news_article,,,,pending,pending,Verify geographic specificity.
